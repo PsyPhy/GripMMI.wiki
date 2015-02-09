@@ -1,0 +1,1 @@
+ * _**GripMMILite.exe**_ reads the data packets from the cache files (like GripMMI) and outputs a subset of data to a console window. This simple program must be edited and recompiled to change the information that is displayed. The module
