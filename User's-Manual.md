@@ -14,6 +14,11 @@ This page describes the functionality of the GripMMI graphical interface. Each i
 * **Cradles** Displays the contents of each of the mass cradles. LMS correspond to the large, medium and small masses.
 * **Acquire** Indicates when GRIP is acquiring (storing) data. The letter 'A' is displayed when markers and analog data are being acquired and stored, while the letter 'F' indicates that the webcam is actively storing images.
 
+* **Workspace Tablet Display** Shows what the subject is seeing on the GRIP hardware in terms of text, picture and control buttons. The window will display either the current state, based on the most recently acquired housekeeping packet received from GRIP, or the display corresponding to the step that has been manually selected in the _Script Navigator_.
+* **Message Type** Indicates the type of message and picture that is being displayed. Possible values are 'Status' meaning that the script will continue to advance, 'Query' when the display is waiting for an action by the subject and 'Alert' indicating that an anomaly has been detected that requires subject intervention. NB: The status may also indicate that a test defined by the current step is pending, but that the outcome is not yet known and that the corresponding Alert has not been triggered. 
+* **Live** Determines whether the current display corresponds to the most recently received packets from GRIP or whether it corresponds to a state that has been manually selected in the  _Script Navigator_.
+* **Error** Indicates an error state of the GRIP script engine. Typically, this means that a 
+
 **Notes** 
 * Normal forces must be at least 0.5 N for the CoP to be defined.
 * The time window defined by _Data Display_ applies to both the strip charts and the phase plots.
