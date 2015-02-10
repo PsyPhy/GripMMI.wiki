@@ -8,7 +8,13 @@ This page describes the functionality of the GripMMI graphical interface. Each i
 
 * **Time Series** Displays data as strip charts. The abscissa measures time while the ordinates show various analog values and the visibility of the manipulandum, target frame and wrist box markers. A pull-down menu allows the user to select different collections of strip charts to be displayed. The _Filter_ checkbox controls whether a recursive low-pass filter is applied to the data prior to being display while the _Autoscale_ checkbox controls whether the abscissa is scaled to match the limits of the data within the defined time window.
 
+* **Markers** Displays the current visibility of the CODA markers.
+* **Targets** Displays the current state of the visible targets on the vertical target mast (top row) and horizontal workspace tablet (bottom row) targets.
+* **Sound** Displays the state of the sound generator. 
+* **Cradles** Displays the contents of each of the mass cradles. LMS correspond to the large, medium and small masses.
+* **Acquire** Indicates when GRIP is acquiring (storing) data. The letter 'A' is displayed when markers and analog data are being acquired and stored, while the letter 'F' indicates that the webcam is actively storing images.
 
 **Notes** 
 * Normal forces must be at least 0.5 N for the CoP to be defined.
 * The time window defined by _Data Display_ applies to both the strip charts and the phase plots.
+* The Markers, Targets, Sound, Cradles and Acquire fields always show the current (latest available) state of the GRIP hardware, independent of the _Data Display_ settings or the _Live_ status of the strip charts or workspace tablet display.
