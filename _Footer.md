@@ -1,1 +1,1 @@
-GripMMI - Copyright (c) 2014-2015 PsyPhy Consulting.
+GripMMI Version 1.1.0 | Copyright (c) 2014-2015 PsyPhy Consulting.
